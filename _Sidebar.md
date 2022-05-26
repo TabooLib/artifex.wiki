@@ -8,4 +8,4 @@
   + Bukkit
   + BungeeCord
 + 工程组件
-+ [TabooLib 相关问题
++ [TabooLib 相关问题](https://github.com/TabooLib/artifex/wiki/TabooLib-相关问题)
