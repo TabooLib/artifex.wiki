@@ -5,7 +5,7 @@
   + 脚本工程
 + 通用注解
 + 通用组件
-  + Bukkit 特有组件
-  + BungeeCord 特有组件
+  + Bukkit
+  + BungeeCord
 + 工程组件
 + TabooLib 相关问题
