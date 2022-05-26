@@ -1,11 +1,12 @@
-+ 准备工作
-  + 插件结构
-+ 插件命令
-+ 编写脚本
-  + 脚本工程
++ [准备工作](https://github.com/TabooLib/artifex/wiki/准备工作)
++ [插件结构](https://github.com/TabooLib/artifex/wiki/插件结构)
++ [插件命令](https://github.com/TabooLib/artifex/wiki/插件命令)
++ [编写脚本](https://github.com/TabooLib/artifex/wiki/编写脚本)
+  + [脚本工程](https://github.com/TabooLib/artifex/wiki/脚本工程)
+  + [注意事项](https://github.com/TabooLib/artifex/wiki/注意事项)
 + 通用注解
 + 通用组件
   + Bukkit
   + BungeeCord
 + 工程组件
-+ TabooLib 相关问题
++ [TabooLib 相关问题](https://github.com/TabooLib/artifex/wiki/TabooLib-相关问题)
