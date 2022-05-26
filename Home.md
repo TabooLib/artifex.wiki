@@ -1,1 +1,1 @@
-Welcome to the artifex wiki!
+你好，朋友。
