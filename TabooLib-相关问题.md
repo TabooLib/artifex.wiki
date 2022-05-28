@@ -40,6 +40,14 @@ restrictAsPlayer { args -> true }
 
 继续使用原始方法将会产生 `Backend Internal error: Exception during IR lowering` 异常。
 
+## module-configuration 模块
+
+在 Artifex 中不再允许使用 `@Config` 或 `@ConfigNode` 创建配置文件，详见 **配置文件** 工程组件。
+
+## module-lang 模块
+
+在 Artifex 中不再允许使用 `sendLang()` 等相关函数发送语言文件，详见 **语言文件** 工程组件。
+
 ## module-ui 模块
 
 在 Artifex 中不再使用 `buildMenu { }` 构建菜单，而替换为以下顶层函数：
