@@ -8,18 +8,18 @@
 
 ```kotlin
 // 获取世界
-fun world(name: String): World?
+fun bukkitWorld(name: String): World?
 
 // 获取玩家
-fun player(name: String): Player?
+fun bukkitPlayer(name: String): Player?
 
 // 获取所有在线玩家
-fun players(): List<Player>
+fun bukkitPlayers(): List<Player>
 
 // 获取坐标
 fun location(world: String, x: Int, y: Int, z: Int, yaw: Int = 0, pitch: Int = 0): Location
-fun location(world: String, x: Double, y: Double, z: Double, yaw: Double = 0.0, pitch: Double = 0.0): Location
 fun location(world: World, x: Int, y: Int, z: Int, yaw: Int = 0, pitch: Int = 0): Location
+fun location(world: String, x: Double, y: Double, z: Double, yaw: Double = 0.0, pitch: Double = 0.0): Location
 fun location(world: World, x: Double, y: Double, z: Double, yaw: Double = 0.0, pitch: Double = 0.0): Location
 
 // 获取方块
