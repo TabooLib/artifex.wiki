@@ -53,16 +53,22 @@ restrictAsPlayer { args -> true }
 在 Artifex 中不再使用 `buildMenu { }` 构建菜单，而替换为以下顶层函数：
 
 ```kotlin
+// 对应 buildMenu<Basic> { }
 fun buildBasicMenu(title: String = "chest", builder: Basic.() -> Unit): Inventory
 
+// 对应 buildMenu<Linked> { }
 fun <T> buildLinkedMenu(title: String = "chest", builder: Linked<T>.() -> Unit): Inventory
   
+// 对应 buildMenu<Stored> { }
 fun buildStoredMenu(title: String = "chest", builder: Stored.() -> Unit): Inventory
 
+// 对应 openMenu<Basic> { }
 fun Player.openBasicMenu(title: String = "chest", builder: Basic.() -> Unit)
 
+// 对应 openMenu<Linked> { }
 fun <T> Player.openLinkedMenu(title: String = "chest", builder: Linked<T>.() -> Unit)
 
+// 对应 openMenu<Stored> { }
 fun Player.openStoredMenu(title: String = "chest", builder: Stored.() -> Unit)
 ```
 
