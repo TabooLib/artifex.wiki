@@ -10,7 +10,10 @@
   + [Bukkit](https://github.com/TabooLib/artifex/wiki/Bukkit)
     + 方块数据容器
   + [BungeeCord](https://github.com/TabooLib/artifex/wiki/BungeeCord)
-+ 工程组件
++ [工程组件](https://github.com/TabooLib/artifex/wiki/工程组件)
+  + 语言文件
+  + 配置文件
+  + 缓存文件
 + 相关问题
   + [Kotlin](https://github.com/TabooLib/artifex/wiki/Kotlin-相关问题)
-  + [TabooLib](https://github.com/TabooLib/artifex/wiki/TabooLib-相关问题)
+  + [TabooLib
