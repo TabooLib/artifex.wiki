@@ -29,8 +29,8 @@ executeAsPlayer { sender, context ->
 
 // 注意没有参数
 // 原本三个参数的方法 suggestion { sender, context, argument -> } 不可使用
-suggestion(uncheck: Boolean = false) { emptyList() }
-suggestionAsPlayer(uncheck: Boolean = false) { emptyList() }
+suggest { emptyList() }
+suggestAsPlayer { emptyList() }
 
 // 注意是一个参数
 // 原本三个参数的方法 restrict { sender, context, argument -> } 不可使用
