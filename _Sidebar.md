@@ -1,4 +1,5 @@
 **目录**
+
 + [插件结构](https://github.com/TabooLib/artifex/wiki/插件结构)
 + [插件命令](https://github.com/TabooLib/artifex/wiki/插件命令)
 + [编写脚本](https://github.com/TabooLib/artifex/wiki/编写脚本)
@@ -16,8 +17,13 @@
   + 配置文件
   + 缓存文件
 
+**开发资源**
+
++ [角色](https://docs.tabooproject.org/plugin/module/common/platform/adapter.html)
++ [反射](https://docs.tabooproject.org/plugin/module/common/reflect.html)
++ [扩展工具](https://docs.tabooproject.org/plugin/module/common/util/index.html)
+
 **相关问题**
+
 + [Kotlin](https://github.com/TabooLib/artifex/wiki/Kotlin-相关问题)
 + [TabooLib](https://github.com/TabooLib/artifex/wiki/TabooLib-相关问题)
-
-
